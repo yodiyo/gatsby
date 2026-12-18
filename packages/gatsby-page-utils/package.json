@@ -24,7 +24,7 @@
     "bluebird": "^3.7.0",
     "chokidar": "3.2.1",
     "fs-exists-cached": "^1.0.0",
-    "glob": "^7.1.4",
+    "glob": "^14.0.6",
     "lodash": "^4.17.15",
     "micromatch": "^3.1.10",
     "slash": "^3.0.0"
