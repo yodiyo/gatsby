@@ -8,8 +8,8 @@
     "build": "gatsby build"
   },
   "dependencies": {
-    "gatsby": "^2.15.34",
-    "gatsby-theme-blog-core": "^1.0.0",
+    "gatsby": "^5.16.1",
+    "gatsby-theme-blog-core": "^4.0.0",
     "react": "^16.10.2",
     "react-dom": "^16.10.2"
   }
